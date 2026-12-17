@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.20.1](https://github.com/career-ops-hq/career-ops/compare/web-v0.20.0...web-v0.20.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **cv-studio:** keep a grouped company's heading with its roles when an earlier entry is hidden ([#9392](https://github.com/career-ops-hq/career-ops/issues/9392)) ([2b5e67d](https://github.com/career-ops-hq/career-ops/commit/2b5e67d83abd087d4cc04746ab93e7a8d3d7fbbd))
+* **node:** raise the Node floor to 22.19 for undici 8 and run shard 1 on it in CI ([#9134](https://github.com/career-ops-hq/career-ops/issues/9134)) ([bdf0e97](https://github.com/career-ops-hq/career-ops/commit/bdf0e97c32da1f0592a53b876e1e91f79eb803e7))
+* **web:** join soft-wrapped bullets in CV Studio base CV ([#9111](https://github.com/career-ops-hq/career-ops/issues/9111)) ([#9405](https://github.com/career-ops-hq/career-ops/issues/9405)) ([2a7b330](https://github.com/career-ops-hq/career-ops/commit/2a7b33092186dcaac5aff02e1ad9ff6de3d1ef9d))
+* **web:** leave room under the page for the version pill and Ask when the sidebar is hidden ([#9385](https://github.com/career-ops-hq/career-ops/issues/9385)) ([3d58829](https://github.com/career-ops-hq/career-ops/commit/3d58829111203515edc92b936393060d7a4ceb0b)), closes [#9377](https://github.com/career-ops-hq/career-ops/issues/9377)
+* **web:** match report posting URLs when clearing the inbox ([#9267](https://github.com/career-ops-hq/career-ops/issues/9267)) ([341345a](https://github.com/career-ops-hq/career-ops/commit/341345a9b50a64e6bf195c0ed5096aeb13509c39))
+
 ## [0.20.0](https://github.com/career-ops-hq/career-ops/compare/web-v0.19.0...web-v0.20.0) (2026-12-16)
 
 
